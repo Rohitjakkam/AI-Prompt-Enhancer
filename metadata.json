@@ -1,0 +1,7 @@
+{
+  "name": "AI Prompt Enhancer",
+  "description": "Record your voice to generate a raw transcription, then let AI enhance it into a detailed and effective prompt for generative models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
